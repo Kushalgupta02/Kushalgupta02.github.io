@@ -185,7 +185,7 @@ export const projects: Project[] = [
       "Computer Vision",
       "Scikit-image",
     ],
-    github: "https://github.com/Kushalgupta02/NeuroMap",
+    github: "https://github.com/Kushalgupta02/Brain-tumour",
     featured: true,
   },
 ];

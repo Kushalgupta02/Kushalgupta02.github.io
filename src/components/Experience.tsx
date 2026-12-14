@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { Briefcase, Calendar, CheckCircle2, Terminal } from "lucide-react";
 import { experiences } from "@/data/portfolio";
 import SectionHeader from "./SectionHeader";
@@ -13,7 +12,7 @@ export default function Experience() {
           <SectionHeader
             badge="Work Experience"
             title="Professional Experience"
-            description="Proven track record in deploying deep learning models into functional web interfaces."
+            description="Building modular Python REST APIs and real-time computer vision inference endpoints."
           />
         </div>
 

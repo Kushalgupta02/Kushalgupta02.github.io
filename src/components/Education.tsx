@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { GraduationCap, MapPin, Award, CheckCircle2 } from "lucide-react";
 import { educationList } from "@/data/portfolio";
 import SectionHeader from "./SectionHeader";
@@ -17,11 +16,11 @@ export default function Education() {
           />
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {educationList.map((edu) => (
             <div
               key={edu.institution}
-              className="p-6 sm:p-8 rounded-2xl glass-card border border-white/5 hover:border-cyan-500/30 transition-all duration-300 space-y-5 flex flex-col justify-between group"
+              className="min-w-0 p-6 sm:p-8 rounded-2xl glass-card border border-white/5 hover:border-cyan-500/30 transition-all duration-300 space-y-5 flex flex-col justify-between group"
             >
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-4">

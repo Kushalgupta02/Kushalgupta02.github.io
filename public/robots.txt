@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kushalgupta.dev/sitemap.xml
+Sitemap: https://kushalgupta02.github.io/sitemap.xml

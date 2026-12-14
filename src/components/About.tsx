@@ -1,12 +1,11 @@
 "use client";
 
-import { motion } from "framer-motion";
 import Image from "next/image";
-import { Brain, Cpu, Sparkles, Layers, ShieldCheck, MapPin } from "lucide-react";
+import { Server, Layers, Sparkles, ShieldCheck, MapPin, Cpu } from "lucide-react";
 import { aboutContent, personalInfo } from "@/data/portfolio";
 import SectionHeader from "./SectionHeader";
 
-const pillarIcons = [Brain, Layers, Sparkles, Cpu];
+const pillarIcons = [Server, Layers, Cpu, Sparkles];
 
 export default function About() {
   return (
@@ -16,13 +15,13 @@ export default function About() {
           <SectionHeader
             badge="Engineering Philosophy"
             title="About Me"
-            description="Bridging algorithmic theory with dependable, production-ready AI software."
+            description="Designing resilient APIs, normalized databases, and applied AI systems built for production."
           />
         </div>
 
-        <div className="grid lg:grid-cols-12 gap-10 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left Column: Polished Photo & Context Badges */}
-          <div className="lg:col-span-5 space-y-4">
+          <div className="lg:col-span-5 min-w-0 space-y-4">
             <div className="relative group max-w-sm mx-auto lg:mx-0">
               {/* Backlight glow */}
               <div className="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-cyan-500/20 via-blue-500/10 to-transparent blur-lg opacity-60 group-hover:opacity-100 transition duration-500" />
@@ -58,16 +57,16 @@ export default function About() {
             <div className="p-4 rounded-xl glass-card border border-white/5 space-y-2 max-w-sm mx-auto lg:mx-0">
               <div className="flex items-center gap-2 text-xs text-neutral-300 font-medium">
                 <ShieldCheck size={14} className="text-cyan-400" />
-                <span>Certified Credentials</span>
+                <span>Verified Highlights</span>
               </div>
               <p className="text-[11px] text-neutral-400 leading-relaxed">
-                Oracle OCI Generative AI Professional &bull; Oracle OCI AI Foundations &bull; Stanford University Advanced Learning Algorithms.
+                ICT4SD 2026 Conference Paper Author &bull; 250+ DSA Problems Solved &bull; Oracle OCI GenAI Professional.
               </p>
             </div>
           </div>
 
           {/* Right Column: Narrative & Architectural Pillars */}
-          <div className="lg:col-span-7 space-y-6">
+          <div className="lg:col-span-7 min-w-0 space-y-6">
             <div className="space-y-4 text-sm sm:text-base text-neutral-300 font-light leading-relaxed">
               {aboutContent.paragraphs.map((paragraph, idx) => (
                 <p key={idx} className="leading-relaxed">
@@ -81,7 +80,7 @@ export default function About() {
               <h3 className="text-xs font-mono uppercase tracking-wider text-cyan-400">
                 Core Architectural Pillars
               </h3>
-              <div className="grid sm:grid-cols-2 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {aboutContent.pillars.map((pillar, i) => {
                   const Icon = pillarIcons[i % pillarIcons.length];
                   return (

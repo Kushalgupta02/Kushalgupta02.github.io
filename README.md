@@ -1,66 +1,42 @@
 # Kushal Gupta — Personal Portfolio
 
-Production-ready personal portfolio website for **Kushal Gupta** (AI & Machine Learning Engineer / Full-Stack Developer).
+Production-ready personal portfolio website for **Kushal Gupta** (Software Engineer | Backend & Full-Stack Developer).
 
-Built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS v4**, and **Framer Motion**.
+Live Site: [https://kushalgupta02.github.io](https://kushalgupta02.github.io)
 
----
-
-## 🚀 Features
-
-- **Dark & Sophisticated Developer Aesthetic**: Refined charcoal/neutral palette with cyan accent, soft highlights, and subtle borders.
-- **Hero Section**: High-resolution professional portrait, punchy headline, quick CTAs, and instant access to GitHub, LinkedIn, and Resume.
-- **Curated Technical Narrative (About)**: Recruiter-tailored story focusing on deep learning, computer vision pipelines, NLP, and full-stack AI deployment.
-- **Industry Experience (IBM)**: Detailing work as a Machine Learning Intern on brain tumor detection, EfficientNet-B3, Grad-CAM explainability, and Flask inference.
-- **Deep-Dive Featured Projects**:
-  - **GrievSetu**: AI-powered grievance classification with multimodal inputs (93% text accuracy with BiLSTM + CBAM, 97.6% image accuracy, FastAPI, React).
-  - **NeuroMap**: 5-stage MRI segmentation pipeline (CLAHE, dual-threshold fusion, watershed, convex hull) and fine-tuned EfficientNet-B3 (90.2% test accuracy) with Grad-CAM.
-- **Skills Categorization**: No artificial percentage bars — organized into Languages, AI/ML, Frameworks/Libraries, Databases, and Tools.
-- **Education & Credentials**: UPES Dehradun B.Tech CSE (AIML), Class XII CBSE, Oracle OCI Generative AI Professional & AI Foundations Associate certifications, Stanford Advanced Learning Algorithms, Deloitte Simulation, Coding World Cup AIR 739, and SIH 2025.
-- **Functional Contact Section**: Pre-validating contact form with instant mail client generation, plus verified direct email, LinkedIn, and GitHub links.
-- **SEO & Accessibility**: OpenGraph tags, Twitter cards, meta descriptions, sitemap.xml, robots.txt, accessible labels, and smooth scrolling with motion preferences.
+Built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**.
 
 ---
 
-## 🛠️ Tech Stack
+## Features
 
-- **Framework**: Next.js 16 (App Router)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS v4
-- **Animations**: Framer Motion
-- **Icons**: Lucide Icons & Custom SVGs
+- **Dark Technical Developer Aesthetic**: Near-black background (`#050608`), subtle grid texture, cyan accents, and responsive glass cards.
+- **Hero & Diagnostics**: Software Engineer positioning, interactive profile terminal snippet, verified engineering metrics (`250+` DSA problems solved, `12.95x` PRM speedup, `8.64` CGPA, `AIR 739`), and 1-click **Resume (PDF)** access.
+- **Work Experience (IBM)**: Details backend Flask REST API engineering, OpenCV preprocessing, multi-stage segmentation, and Grad-CAM visual overlay generation.
+- **Featured Engineering Projects**:
+  - **AI HR Resume & LinkedIn Shortlisting Agent**: Asynchronous FastAPI, PostgreSQL (`asyncpg`, Alembic), Next.js TypeScript, Docker Compose, JWT auth, batch PDF/DOCX ingestion, and ReportLab exports.
+  - **GrievSetu**: Dual React (Vite) portals, 20+ FastAPI REST endpoints, SQLAlchemy (MySQL/SQLite), PyJWT token-version invalidation, SLA routing, conflict flagging, and streaming `.xlsx` exports.
+  - **MediRoute**: Autonomous hospital delivery robot PRM motion planner (`SciPy cKDTree`, `NetworkX`, `CoppeliaSim ZeroMQ API`, `OMPL`, `unittest`) with `<0.01s` dynamic refresh and `12.95x` speedup.
+  - **NeuroMap**: 5-stage OpenCV MRI segmentation and Grad-CAM explainability web application ([Live Demo](https://brain-tumour-neuro.vercel.app/)).
+  - **Smart Library Management System**: 26-class modular Java Swing desktop application with 3-role RBAC and normalized 4-table MySQL JDBC persistence.
+- **Research Work**: *A Hybrid Deep Learning Approach for Grievance Classification in Digital Governance Systems* — **ICT4SD 2026** Conference Paper.
+- **Skills & Credentials**: Languages, Backend & Web Frameworks, Databases & ORMs, CS Fundamentals & Security, DevOps & Developer Tools, Applied AI & Scientific Stack, plus Oracle OCI, Stanford, Forage, SIH 2025, and Coding World Cup credentials.
 
 ---
 
-## 💻 Getting Started
-
-### 1. Install Dependencies
+## Running Locally
 
 ```bash
 npm install
-```
-
-### 2. Run the Development Server
-
-```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the portfolio.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### 3. Build for Production
+### Build Static Export
 
 ```bash
 npm run build
-npm run start
 ```
 
----
-
-## 🌐 Deploy to Vercel
-
-The portfolio is structured for zero-configuration deployment on [Vercel](https://vercel.com/):
-
-1. Push this repository to GitHub.
-2. Import the project into Vercel.
-3. Deploy!
+Static assets are generated in `./out` and automatically deployed to GitHub Pages via `.github/workflows/deploy.yml`.

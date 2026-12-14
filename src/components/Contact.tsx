@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { motion } from "framer-motion";
 import {
   Mail,
   Send,
@@ -75,9 +74,9 @@ export default function Contact() {
           />
         </div>
 
-        <div className="grid lg:grid-cols-12 gap-10 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left Column: Direct Channels */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-5 min-w-0 space-y-6">
             <div className="space-y-3">
               <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
                 Let&apos;s build something{" "}
@@ -86,7 +85,7 @@ export default function Contact() {
                 </span>
               </h3>
               <p className="text-sm text-neutral-400 font-light leading-relaxed">
-                Currently open to Software Engineering, Full-Stack, and AI/ML Internship &amp; Full-Time roles.
+                Currently open to Software Engineering, Backend, Full-Stack, and Applied AI opportunities.
               </p>
             </div>
 
@@ -174,7 +173,7 @@ export default function Contact() {
           </div>
 
           {/* Right Column: Interactive Contact Form */}
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-7 min-w-0">
             <div className="p-6 sm:p-8 rounded-3xl glass-card border border-white/5 space-y-6">
               <div className="flex items-center justify-between pb-4 border-b border-white/5">
                 <div className="flex items-center gap-2 text-white font-medium text-sm">
@@ -208,7 +207,7 @@ export default function Contact() {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4" noValidate>
-                  <div className="grid sm:grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div className="space-y-1.5">
                       <label htmlFor="name" className="text-xs font-mono text-neutral-400">
                         Your Name *
@@ -218,7 +217,7 @@ export default function Contact() {
                         type="text"
                         value={formData.name}
                         onChange={(e) => setFormData((d) => ({ ...d, name: e.target.value }))}
-                        placeholder="Dr. John Doe"
+                        placeholder="Your name"
                         className={`w-full px-4 py-2.5 rounded-xl bg-neutral-900/80 border text-xs sm:text-sm text-white placeholder:text-neutral-600 outline-none transition-colors focus:border-cyan-500/50 ${
                           errors.name ? "border-red-500/60" : "border-white/5"
                         }`}
@@ -235,7 +234,7 @@ export default function Contact() {
                         type="email"
                         value={formData.email}
                         onChange={(e) => setFormData((d) => ({ ...d, email: e.target.value }))}
-                        placeholder="john@example.com"
+                        placeholder="you@company.com"
                         className={`w-full px-4 py-2.5 rounded-xl bg-neutral-900/80 border text-xs sm:text-sm text-white placeholder:text-neutral-600 outline-none transition-colors focus:border-cyan-500/50 ${
                           errors.email ? "border-red-500/60" : "border-white/5"
                         }`}

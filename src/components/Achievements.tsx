@@ -1,7 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { Award, Trophy, Medal, Sparkles, CheckCircle2 } from "lucide-react";
+import { Award, Trophy, Medal, Sparkles, CheckCircle2, ExternalLink } from "lucide-react";
 import { achievementsList } from "@/data/portfolio";
 import SectionHeader from "./SectionHeader";
 
@@ -19,18 +18,18 @@ export default function Achievements() {
         <div>
           <SectionHeader
             badge="Credentials & Recognition"
-            title="Honours & Certifications"
-            description="Verified certifications, competitive coding rankings, and hackathon milestones."
+            title="Certifications & Achievements"
+            description="Competitive programming milestones, hackathon qualifications, industry certifications, and simulations."
           />
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {achievementsList.map((item) => {
             const Icon = categoryIcon[item.category] || Award;
             return (
               <div
                 key={item.title}
-                className="p-6 rounded-2xl glass-card border border-white/5 hover:border-cyan-500/30 transition-all duration-300 space-y-4 flex flex-col justify-between group"
+                className="min-w-0 p-6 rounded-2xl glass-card border border-white/5 hover:border-cyan-500/30 transition-all duration-300 space-y-4 flex flex-col justify-between group"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
@@ -59,9 +58,22 @@ export default function Achievements() {
                   </p>
                 </div>
 
-                <div className="pt-2 border-t border-white/5 flex items-center gap-1.5 text-[11px] font-mono text-neutral-500">
-                  <CheckCircle2 size={12} className="text-cyan-400" />
-                  <span>Credential Verified</span>
+                <div className="pt-2 border-t border-white/5 flex items-center justify-between gap-2 text-[11px] font-mono text-neutral-500">
+                  <span className="flex items-center gap-1.5">
+                    <CheckCircle2 size={12} className="text-cyan-400" />
+                    <span>Verified</span>
+                  </span>
+                  {item.link && (
+                    <a
+                      href={item.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-cyan-400 hover:text-cyan-300 transition-colors"
+                    >
+                      <span>View Repo</span>
+                      <ExternalLink size={11} />
+                    </a>
+                  )}
                 </div>
               </div>
             );

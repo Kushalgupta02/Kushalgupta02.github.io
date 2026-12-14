@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import Image from "next/image";
 import { ArrowDown, FileText, Terminal, ShieldCheck, Sparkles } from "lucide-react";
 import { personalInfo, heroMetrics, heroTerminal } from "@/data/portfolio";
@@ -22,16 +21,16 @@ export default function Hero() {
       <div className="absolute top-1/3 right-10 w-[350px] h-[350px] bg-blue-600/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="relative z-10 max-w-6xl mx-auto w-full space-y-16">
-        <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           {/* Left Column: Technical Narrative & Actions */}
-          <div className="lg:col-span-7 space-y-6">
+          <div className="lg:col-span-7 min-w-0 space-y-6">
             {/* Status Pill */}
-            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-cyan-500/30 bg-neutral-900/80 backdrop-blur-md text-xs font-mono text-neutral-300">
-              <span className="relative flex h-2 w-2">
+            <div className="inline-flex max-w-full items-center gap-2.5 px-3.5 py-1.5 rounded-2xl sm:rounded-full border border-cyan-500/30 bg-neutral-900/80 backdrop-blur-md text-[11px] sm:text-xs font-mono text-neutral-300">
+              <span className="relative flex h-2 w-2 shrink-0">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-400" />
               </span>
-              <span>AI / ML Engineer &amp; Full-Stack Developer</span>
+              <span className="leading-snug">{personalInfo.role}</span>
             </div>
 
             {/* Name & Headline */}
@@ -43,15 +42,15 @@ export default function Hero() {
                 </span>
               </h1>
               <p className="text-lg sm:text-xl font-medium text-cyan-400 font-mono">
-                Bridging Deep Learning Research with Scalable Production Systems
+                Building Containerized APIs, Full-Stack Platforms &amp; Applied AI Systems
               </p>
             </div>
 
             {/* Concise Story */}
             <p className="text-neutral-400 text-sm sm:text-base leading-relaxed max-w-2xl font-light">
-              B.Tech CSE (AIML) student at UPES with hands-on experience developing end-to-end AI applications.
-              From fine-tuning computer vision classifiers (EfficientNet-B3 with Grad-CAM explainability) at IBM to
-              architecting multimodal grievance pipelines with BiLSTM &amp; CBAM attention mechanisms.
+              Computer Science Engineering (AIML) undergraduate at UPES (CGPA 8.64/10.0) and former IBM Machine Learning
+              Intern. Experienced building containerized FastAPI and Flask microservices, Next.js &amp; React TypeScript
+              interfaces, and relational schemas in PostgreSQL and MySQL, backed by 250+ DSA problems solved.
             </p>
 
             {/* CTAs */}
@@ -83,7 +82,7 @@ export default function Hero() {
             </div>
 
             {/* Verified Developer Links */}
-            <div className="flex items-center gap-4 pt-3 text-xs text-neutral-400">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-3 text-xs text-neutral-400">
               <a
                 href={personalInfo.github}
                 target="_blank"
@@ -107,7 +106,7 @@ export default function Hero() {
           </div>
 
           {/* Right Column: High-End Framed Photo & Interactive Terminal */}
-          <div className="lg:col-span-5 flex flex-col items-center lg:items-end space-y-5">
+          <div className="lg:col-span-5 min-w-0 flex flex-col items-center lg:items-end space-y-5">
             {/* Visual Photo Card with Ambient Backlight & Technical HUD */}
             <div className="relative group">
               {/* Radial Glow behind Image */}
@@ -116,7 +115,7 @@ export default function Hero() {
               <div className="relative w-64 sm:w-72 aspect-[4/5] rounded-2xl overflow-hidden glass-card border border-white/10 shadow-2xl">
                 <Image
                   src="/images/hero.jpg"
-                  alt="Kushal Gupta - AI & Machine Learning Engineer"
+                  alt="Kushal Gupta - Software Engineer & Full-Stack Developer"
                   fill
                   priority
                   className="object-cover object-top filter brightness-[1.02] contrast-[1.03] group-hover:scale-105 transition-transform duration-500"
@@ -136,7 +135,7 @@ export default function Hero() {
                     </div>
                   </div>
                   <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
-                    IBM ML Alum
+                    IBM ML Intern
                   </span>
                 </div>
               </div>
@@ -165,13 +164,13 @@ export default function Hero() {
                 </p>
                 <div className="text-[10px] text-neutral-400 space-y-0.5 pl-2 border-l border-cyan-500/30">
                   <p>
-                    <span className="text-neutral-500">focus:</span> [{heroTerminal.output.coreFocus.slice(0, 2).join(", ")}]
+                    <span className="text-neutral-500">focus:</span> [{heroTerminal.output.coreFocus.slice(0, 3).join(", ")}]
                   </p>
                   <p>
-                    <span className="text-neutral-500">stack:</span> [{heroTerminal.output.activeStack.slice(0, 4).join(", ")}]
+                    <span className="text-neutral-500">stack:</span> [{heroTerminal.output.activeStack.slice(0, 5).join(", ")}]
                   </p>
                   <p>
-                    <span className="text-neutral-500">certified:</span> Oracle OCI GenAI Professional &apos;25
+                    <span className="text-neutral-500">research:</span> {heroTerminal.output.research}
                   </p>
                 </div>
               </div>
@@ -184,7 +183,7 @@ export default function Hero() {
           {heroMetrics.map((metric, i) => (
             <div
               key={i}
-              className="glass-card p-4 rounded-xl border border-white/5 flex flex-col justify-between group hover:border-cyan-500/30 transition-all duration-300"
+              className="glass-card min-w-0 p-4 rounded-xl border border-white/5 flex flex-col justify-between group hover:border-cyan-500/30 transition-all duration-300"
             >
               <div className="flex items-center justify-between">
                 <span className="text-xs font-mono text-neutral-500 uppercase tracking-wider">
